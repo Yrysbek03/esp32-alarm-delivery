@@ -21,7 +21,7 @@ def arrow(x1, y1, x2, y2):
 
 box(0, 36, 20, 28, "Sensors", ["PIR motion", "door reed", "tilt/shock", "(wired)"])
 box(30, 36, 28, 28, "ESP32 node", ["debounce, arming", "queue (64 events)", "resend until ACK", "heartbeat every H"], fill="#eeeeee")
-box(70, 36, 30, 28, "Monitoring centre", ["MQTT broker", "ACK, de-duplication", "watchdog k\u00b7H", "SQLite log"], fill="#eeeeee")
+box(70, 36, 30, 28, "Monitoring center", ["MQTT broker", "ACK, de-duplication", "watchdog k\u00b7H", "SQLite log"], fill="#eeeeee")
 arrow(20, 50, 30, 50)
 arrow(58, 56, 70, 56); ax.text(64, 57.5, "alarm, HB", ha="center", va="bottom", fontsize=5.2)
 arrow(70, 44, 58, 44); ax.text(64, 42.5, "ACK", ha="center", va="top", fontsize=5.2)
