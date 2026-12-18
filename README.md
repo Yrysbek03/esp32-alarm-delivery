@@ -1,7 +1,7 @@
 # Reliable alarm delivery from a low-cost IoT node to a security monitoring center
 
 Code, firmware and measurement data for the paper
-*"Reliable Alarm Delivery from Low-Cost IoT Nodes to a Security Monitoring Center"*
+*"Reliable Alarm Delivery from a Low-Cost IoT Node to a Security Monitoring Center: Store-and-Forward over MQTT with EN 50136-Based Link Supervision"*
 (submitted to the 2027 IEEE 4th International Student Conference on Digital Generation).
 
 An ESP32 node with three wired zones (PIR motion, door reed switch, tilt/shock tamper) reports alarms
